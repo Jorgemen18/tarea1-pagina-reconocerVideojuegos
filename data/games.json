@@ -1,0 +1,19 @@
+{
+  "games": [
+    {
+      "id": "mm2",
+      "title": "Mega Man 2",
+      "platform": "NES / Famicom",
+      "release": "1988",
+      "synopsis": "En Mega Man 2, el valiente robot Mega Man debe derrotar al malvado Dr. Wily y a sus ocho Robot Masters para salvar al mundo.",
+      "genre": "Acción / Plataformas",
+      "developer": "Capcom",
+      "note": "Clásico de la era 8-bits",
+      "curiosities": [
+        "Mega Man 2 es considerado uno de los mejores juegos de la NES.",
+        "Introdujo el sistema de E-Tanks y varios niveles icónicos.",
+        "La banda sonora es recordada como una de las mejores de la época."
+      ]
+    }
+  ]
+}

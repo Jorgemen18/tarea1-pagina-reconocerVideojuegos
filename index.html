@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Descubre tu videojuego - Demo estático</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>DESCUBRE TU VIDEOJUEGO</h1>
+      <p class="subtitle">Sube una captura y descubre todo sobre tu videojuego.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="upload-area">
+      <div class="upload-left">
+        <div id="drop-zone" class="drop-zone" aria-label="Área de subida">
+          <button id="upload-btn" class="primary-btn">SUBE TU CAPTURA DEL JUEGO</button>
+          <input id="file-input" type="file" accept="image/*" hidden>
+          <p class="formats">Formatos admitidos: JPG, PNG, GIF</p>
+          <p id="error-msg" class="error" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <div class="upload-right">
+        <div class="preview-box">
+          <img id="preview-img" src="assets/placeholder.svg" alt="Previsualización"/>
+        </div>
+      </div>
+    </section>
+
+    <section class="results">
+      <div class="panel result-panel">
+        <h3>RESULTADO DEL ANÁLISIS</h3>
+        <h2 id="game-title">-</h2>
+        <p><strong>Plataforma:</strong> <span id="game-platform">-</span></p>
+        <p><strong>Lanzamiento:</strong> <span id="game-release">-</span></p>
+      </div>
+
+      <div class="panel synopsis-panel">
+        <h3>SINOPSIS DEL JUEGO</h3>
+        <p id="game-synopsis">Sube una imagen para ver la sinopsis.</p>
+      </div>
+
+      <div class="panel data-panel">
+        <h3>DATOS DEL JUEGO</h3>
+        <ul id="game-data">
+          <li><strong>Género:</strong> <span id="game-genre">-</span></li>
+          <li><strong>Desarrollador:</strong> <span id="game-developer">-</span></li>
+          <li><strong>Notas:</strong> <span id="game-note">-</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="curiosities">
+      <div class="curio-box">
+        <h3>CURIOSIDADES</h3>
+        <ul id="game-curiosities">
+          <li>Sube una imagen para ver curiosidades.</li>
+        </ul>
+      </div>
+      <div class="actions">
+        <button id="reset-btn" class="secondary-btn">ANALIZAR OTRA IMAGEN</button>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
